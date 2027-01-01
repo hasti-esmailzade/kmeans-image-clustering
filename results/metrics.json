@@ -1,0 +1,162 @@
+{
+  "training_shape": [
+    20000,
+    1200
+  ],
+  "test_shape": [
+    13,
+    1200
+  ],
+  "seed": 42,
+  "metrics": {
+    "k10 random pixels": {
+      "mean_squared_distance": 89.40441628083236,
+      "silhouette_sample_1000": 0.08601763679397983,
+      "cluster_sizes": [
+        1663,
+        2295,
+        1705,
+        2135,
+        2456,
+        2230,
+        2229,
+        1946,
+        1682,
+        1659
+      ],
+      "test_mean_squared_distance": 94.88819691330175
+    },
+    "k10 random rows": {
+      "mean_squared_distance": 90.65902579393024,
+      "silhouette_sample_1000": 0.0785188352888731,
+      "cluster_sizes": [
+        927,
+        2691,
+        2503,
+        2417,
+        1235,
+        951,
+        2799,
+        3312,
+        1039,
+        2126
+      ],
+      "test_mean_squared_distance": 96.91038551285884
+    },
+    "k10 block means": {
+      "mean_squared_distance": 90.04763817143495,
+      "silhouette_sample_1000": 0.08028587067185206,
+      "cluster_sizes": [
+        2081,
+        2134,
+        2179,
+        1815,
+        2835,
+        1406,
+        1449,
+        2420,
+        1281,
+        2400
+      ],
+      "test_mean_squared_distance": 97.92136660670485
+    },
+    "k10 selected rows": {
+      "mean_squared_distance": 89.40405256544946,
+      "silhouette_sample_1000": 0.08593251731584092,
+      "cluster_sizes": [
+        2462,
+        2279,
+        1930,
+        1735,
+        2123,
+        1680,
+        1675,
+        1690,
+        2217,
+        2209
+      ],
+      "test_mean_squared_distance": 94.76506441306074
+    },
+    "k20 random pixels": {
+      "mean_squared_distance": 80.00226009891689,
+      "silhouette_sample_1000": 0.07566207724564113,
+      "cluster_sizes": [
+        785,
+        669,
+        1452,
+        924,
+        882,
+        825,
+        923,
+        954,
+        887,
+        864,
+        828,
+        1185,
+        1807,
+        961,
+        839,
+        1359,
+        1302,
+        730,
+        1005,
+        819
+      ],
+      "test_mean_squared_distance": 84.73329340088407
+    },
+    "k20 random rows": {
+      "mean_squared_distance": 80.29982839122006,
+      "silhouette_sample_1000": 0.07381104414133097,
+      "cluster_sizes": [
+        716,
+        880,
+        1356,
+        925,
+        822,
+        883,
+        1375,
+        1116,
+        887,
+        1093,
+        1116,
+        763,
+        935,
+        853,
+        1012,
+        1122,
+        1415,
+        884,
+        1483,
+        364
+      ],
+      "test_mean_squared_distance": 82.73075320320443
+    },
+    "k20 block means": {
+      "mean_squared_distance": 80.24763079347261,
+      "silhouette_sample_1000": 0.07371718289603615,
+      "cluster_sizes": [
+        843,
+        795,
+        854,
+        1579,
+        1853,
+        632,
+        1340,
+        1061,
+        901,
+        992,
+        850,
+        1068,
+        1217,
+        563,
+        407,
+        936,
+        769,
+        727,
+        1431,
+        1182
+      ],
+      "test_mean_squared_distance": 85.43433265409597
+    }
+  }
+}
